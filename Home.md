@@ -7,6 +7,7 @@ Trabalho desenvolvido durante as disciplinas de:
 Integrantes do Grupo:
 - Cassiano Kunsch
 - Carlos Guilherme F. Pedroni
+- Douglas Incaio
 
 # Sumário
 ### 1. [Gerência de Requisitos](https://github.com/Cassianokunsch/template/wiki/1.-Ger%C3%AAncia-de-Requisitos)<br>
